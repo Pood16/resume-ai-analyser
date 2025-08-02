@@ -1,14 +1,19 @@
 
-
+import { Routes, Route } from 'react-router'
+import Home from "./pages/Home.tsx";
+import Upload from "./pages/Upload.tsx";
+import LayoutPage from "./components/LayoutPage.tsx";
 
 function App() {
 
 
   return (
-    <>
-        <h1>This is a simple tailwindcss test</h1>
-        <h2>This is a simple tailwindcss test</h2>
-    </>
+    <Routes>
+        <Route path="/" element={<LayoutPage />}>
+            <Route index element={<Home />} />
+            <Route path="uplaod" element={<Upload />} />
+        </Route>
+    </Routes>
   )
 }
 
